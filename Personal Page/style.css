@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    !important;
+    background-color: #232323;
+    color: #ececec;
+}
+
+body {
+    background-color: #232323;
+}
+
+#navbar-container {
+    border-bottom: 1px solid #ececec;
+
+    padding: 3em;
+    margin-bottom: 3em;
+}
+
+#initials-logo {
+    font-size: 2em;
+}
+
+#main-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3em;
+    padding-left: 5em;
+    padding-right: 5em;
+}
+
+#main-container img {
+    margin-right: 3em;
+}
+
+#image-side {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    text-align: center;
+}
+
+#main-information {
+    display: flex;
+}
+
+#text-side {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+#list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+#list-container ol{
+    font-size: 1.2em;
+    margin-left: 2em;
+}
+
+#most-accessed-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+#sites-links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+#sites-links-container a {
+    width: fit-content;
+    text-decoration: none;
+    color: #ececec;
+    margin-left: 1em;
+}
+
+#sites-links-container a:hover {
+    text-decoration: underline;
+    color: #aaaaaa;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3em;
+    border-top: 1px solid #ececec;
+    padding: 3em;
+}
